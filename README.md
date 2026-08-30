@@ -28,6 +28,7 @@ From art to business, generative AI is making waves across the globe. It's set t
   - [PortraitArt](https://portraitart.app): photo to art.
   - [HeadshotPro](https://www.headshotpro.com/): AI headshot.
   - [PhotoRoom](https://www.photoroom.com/): background removal, AI photo editor.
+  - [PixMind](https://www.pixmind.io/): multi-model workspace for AI image and video generation and editing.
   - [Playground](https://playground.com/): AI designer.
 
 <a id="text-generators"></a>
